@@ -14,15 +14,6 @@
 ### **The Modern Clinic Operating System**
 *Digitizing small clinics. Empowering doctors. Connecting patients.*
 
-<br/>
-
-[![Status](https://img.shields.io/badge/Status-In%20Development-0D9488?style=for-the-badge)](#)
-[![Version](https://img.shields.io/badge/Version-1.0.0--alpha-5EEAD4?style=for-the-badge)](#)
-[![Market](https://img.shields.io/badge/Market-India%20%F0%9F%87%AE%F0%9F%87%B3-0D9488?style=for-the-badge)](#)
-[![Model](https://img.shields.io/badge/Model-B2B2C%20SaaS-5EEAD4?style=for-the-badge)](#)
-[![License](https://img.shields.io/badge/License-Proprietary-gray?style=for-the-badge)](#)
-
-<br/>
 
 > **Built solo. Designed for India's 1.5 million independent clinics.**
 > A multi-tenant healthcare SaaS platform that gives every small clinic
@@ -38,43 +29,43 @@
 ## 📋 Table of Contents
 
 - [📋 Table of Contents](#-table-of-contents)
-- [🔴 The Problem](#-the-problem)
-- [✅ The Solution](#-the-solution)
-- [📦 Product Suite](#-product-suite)
-  - [🖥️ 1. Clinic Management Web App](#️-1-clinic-management-web-app)
-  - [📱 2. ClinicOS Patient Mobile App](#-2-clinicos-patient-mobile-app)
-  - [🌐 3. Public Clinic Website](#-3-public-clinic-website)
-  - [⚙️ 4. Platform Admin Dashboard](#️-4-platform-admin-dashboard)
-- [🎯 Who It's For](#-who-its-for)
-- [🚀 Core Features](#-core-features)
+- [The Problem](#the-problem)
+- [The Solution](#the-solution)
+- [Product Suite](#product-suite)
+  - [1. Clinic Management Web App](#1-clinic-management-web-app)
+  - [2. ClinicOS Patient Mobile App](#2-clinicos-patient-mobile-app)
+  - [3. Public Clinic Website](#3-public-clinic-website)
+  - [4. Platform Admin Dashboard](#4-platform-admin-dashboard)
+- [Who It's For](#who-its-for)
+- [Core Features](#core-features)
   - [For Clinics](#for-clinics)
   - [For Patients *(Mobile App)*](#for-patients-mobile-app)
-- [🏗️ Architecture](#️-architecture)
+- [Architecture](#architecture)
   - [Multi-Tenant Design](#multi-tenant-design)
   - [System Overview](#system-overview)
   - [Note Locking Architecture](#note-locking-architecture)
-- [🛠 Tech Stack](#-tech-stack)
-- [💰 Business Model](#-business-model)
-- [🗺 Development Roadmap](#-development-roadmap)
-- [🔐 System Design Highlights](#-system-design-highlights)
+- [Tech Stack](#tech-stack)
+- [Business Model](#business-model)
+- [Development Roadmap](#development-roadmap)
+- [System Design Highlights](#system-design-highlights)
   - [Security by Design](#security-by-design)
   - [Compliance Direction](#compliance-direction)
   - [AI Safety](#ai-safety)
-- [📊 Project Status](#-project-status)
-- [👤 Author](#-author)
+- [Project Status](#project-status)
+- [Author](#author)
 
 ---
 
-## 🔴 The Problem
+## The Problem
 
 India has over **1.5 million independent clinics**. Most of them still run on:
 
-- 📋 Paper-based patient records and handwritten prescriptions
+- Paper-based patient records and handwritten prescriptions
 - 📞 WhatsApp groups and phone calls for appointment booking
-- 🗂 Zero structured documentation of clinical visits
-- 👤 No digital identity — no website, no online presence
-- 💸 Enterprise EMR software priced for hospitals, not 2-doctor practices
-- 🤐 Patients who leave a visit with no record of what happened
+- Zero structured documentation of clinical visits
+-  No digital identity — no website, no online presence
+- Enterprise EMR software priced for hospitals, not 2-doctor practices
+-  Patients who leave a visit with no record of what happened
 
 Existing platforms like **Practo Ray**, **HealthPlix**, and **Clinicea** address parts of this — but none of them serve as a true end-to-end operating system for an independent clinic. They're either too expensive, too complex, or too narrowly focused on billing or EMR digitization alone.
 
@@ -82,7 +73,7 @@ Existing platforms like **Practo Ray**, **HealthPlix**, and **Clinicea** address
 
 ---
 
-## ✅ The Solution
+## The Solution
 
 **ClinicOS** is a **B2B2C SaaS platform** built specifically for small and growing clinics in India.
 
@@ -91,11 +82,11 @@ Existing platforms like **Practo Ray**, **HealthPlix**, and **Clinicea** address
          │
          │  sells to
          ▼
-  🏥  Clinic  (B2B Client / Tenant)
+    Clinic  (B2B Client / Tenant)
          │
          │  serves
          ▼
-  🧑‍⚕️  Patient  (End User / Consumer)
+    Patient  (End User / Consumer)
 ```
 
 ClinicOS gives **clinics** a powerful management system to run their operations, and gives their **patients** a mobile app to book appointments, track their visit in real time, and read their treatment summary — all connected, all transparent.
@@ -104,11 +95,11 @@ The clinic is the customer. The patient is the beneficiary. ClinicOS is the oper
 
 ---
 
-## 📦 Product Suite
+##  Product Suite
 
 ClinicOS ships as three interconnected products:
 
-### 🖥️ 1. Clinic Management Web App
+###  1. Clinic Management Web App
 > *The internal command center for the clinic*
 
 A full-featured web application used by clinic staff daily. Covers patient registration, appointment scheduling, real-time visit queues, nurse vitals intake, doctor consultation workflows, and clinical note management — all in one interface.
@@ -117,7 +108,7 @@ A full-featured web application used by clinic staff daily. Covers patient regis
 
 ---
 
-### 📱 2. ClinicOS Patient Mobile App
+###  2. ClinicOS Patient Mobile App
 > *One app. Every clinic. Every visit.*
 
 A single React Native mobile application published on the App Store and Play Store. Patients log in with their phone number, see the clinics they're registered at, book appointments, track their live queue position, and access their complete visit history and treatment summaries.
@@ -128,21 +119,21 @@ The app is **clinic-branded** — each clinic's logo, name, and colors are displ
 
 ---
 
-### 🌐 3. Public Clinic Website
+###  3. Public Clinic Website
 > *Every clinic deserves a digital identity*
 
 Each clinic on ClinicOS receives a branded public website at their own subdomain (`drsharma.clinicos.in`). The site showcases the clinic's services, doctor profiles, operating hours, and links patients to the mobile app for booking. No code required — fully managed through the clinic settings dashboard.
 
 ---
 
-### ⚙️ 4. Platform Admin Dashboard
+###  4. Platform Admin Dashboard
 > *Tenant management and system health for the platform owner*
 
 Internal tooling for managing clinic onboarding, monitoring tenant health, and tracking platform-level usage and billing.
 
 ---
 
-## 🎯 Who It's For
+##  Who It's For
 
 | Segment | Description |
 |---|---|
@@ -153,7 +144,7 @@ Internal tooling for managing clinic onboarding, monitoring tenant health, and t
 
 ---
 
-## 🚀 Core Features
+##  Core Features
 
 ### For Clinics
 
@@ -224,16 +215,16 @@ Internal tooling for managing clinic onboarding, monitoring tenant health, and t
 
 ### For Patients *(Mobile App)*
 
-- 📅 **Book appointments** directly from the app — select doctor, date, and time slot
-- 🔢 **Live queue position** — know exactly where you are in line after check-in
-- 📋 **Visit summaries** — plain language: what was found, what was prescribed, what to do next
-- 💊 **Structured prescriptions** — medicine, dosage, frequency, duration in a clean readable format
-- 🔔 **Push notifications** — appointment confirmation, 24-hour reminder, 1-hour reminder, summary ready
-- 🏥 **Multi-clinic support** — registered at multiple clinics? Switch between them in one tap
+-  **Book appointments** directly from the app — select doctor, date, and time slot
+-  **Live queue position** — know exactly where you are in line after check-in
+-  **Visit summaries** — plain language: what was found, what was prescribed, what to do next
+-  **Structured prescriptions** — medicine, dosage, frequency, duration in a clean readable format
+-  **Push notifications** — appointment confirmation, 24-hour reminder, 1-hour reminder, summary ready
+-  **Multi-clinic support** — registered at multiple clinics? Switch between them in one tap
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Multi-Tenant Design
 
@@ -317,7 +308,7 @@ Medical notes are **legal records**. ClinicOS treats them as immutable once fina
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Rationale |
 |---|---|---|
@@ -335,7 +326,7 @@ Medical notes are **legal records**. ClinicOS treats them as immutable once fina
 
 ---
 
-## 💰 Business Model
+##  Business Model
 
 | Tier | Includes | Target |
 |---|---|---|
@@ -347,7 +338,7 @@ AI features are billed as an **add-on layer** — keeping the base platform affo
 
 ---
 
-## 🗺 Development Roadmap
+##  Development Roadmap
 
 ```
 Phase 1 — Core MVP                          [Current]
@@ -393,7 +384,7 @@ Phase 4 — Production Scaling               [Month 7–9]
 
 ---
 
-## 🔐 System Design Highlights
+##  System Design Highlights
 
 ### Security by Design
 - All data scoped to `clinic_id` at application and database layers
@@ -416,7 +407,7 @@ Phase 4 — Production Scaling               [Month 7–9]
 
 ---
 
-## 📊 Project Status
+##  Project Status
 
 | Component | Status |
 |---|---|
@@ -435,11 +426,10 @@ Phase 4 — Production Scaling               [Month 7–9]
 
 ---
 
-## 👤 Author
+##  Author
 
 **Raghu Ram Komara**
 MS Artificial Intelligence & Business Analytics — University of South Florida (GPA 3.83)
-Salesforce Certified Administrator · Platform Developer I · AI Associate
 
 📍 Tampa, FL / India
 🔗 [GitHub](https://github.com/raghuramkomara2906)

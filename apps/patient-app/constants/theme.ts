@@ -1,0 +1,30 @@
+export const Colors = {
+  primary:       "#1565C0",
+  primaryLight:  "#1976D2",
+  primaryPale:   "#E8F0FB",
+  primaryDark:   "#0D47A1",
+  white:         "#FFFFFF",
+  bg:            "#F8FAFF",
+  card:          "#FFFFFF",
+  border:        "#E8EDF5",
+  text:          "#1A2340",
+  textSecondary: "#64748B",
+  textMuted:     "#94A3B8",
+  success:       "#16A34A",
+  successPale:   "#DCFCE7",
+  warning:       "#D97706",
+  warningPale:   "#FEF3C7",
+  error:         "#DC2626",
+  errorPale:     "#FEE2E2",
+  purple:        "#7C3AED",
+  purplePale:    "#EDE9FE",
+}
+
+export const STATUS_COLOR: Record<string, { bg: string; text: string; label: string }> = {
+  waiting:     { bg: Colors.warningPale, text: Colors.warning,  label: "Waiting"      },
+  with_nurse:  { bg: Colors.primaryPale, text: Colors.primary,  label: "With Nurse"   },
+  with_doctor: { bg: Colors.purplePale,  text: Colors.purple,   label: "With Doctor"  },
+  completed:   { bg: Colors.successPale, text: Colors.success,  label: "Completed"    },
+  cancelled:   { bg: "#F1F5F9",          text: "#64748B",       label: "Cancelled"    },
+  booked:      { bg: Colors.primaryPale, text: Colors.primary,  label: "Confirmed"    },
+}

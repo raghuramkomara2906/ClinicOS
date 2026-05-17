@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+
+# Python
+apps/ai-service/venv/
+apps/ai-service/__pycache__/
+apps/ai-service/**/__pycache__/
+apps/ai-service/**/*.pyc
+apps/ai-service/**/*.pyo
+apps/ai-service/.pytest_cache/
+
+# Supabase
+packages/database/supabase/.temp/
+
+# Env files
+.env
+.env.local
+.env.production
+.env*.local
+
+# Build artifacts
+apps/web/tsconfig.tsbuildinfo
+dist/
+build/
+
+# Misc
+.DS_Store
+*.log

@@ -1,0 +1,19 @@
+{
+  "name": "clinicos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm --filter web lint",
+    "ai:dev": "pnpm --filter ai-service dev",
+    "db:start": "pnpm --filter @clinicos/database supabase:start",
+    "db:stop": "pnpm --filter @clinicos/database supabase:stop",
+    "db:reset": "pnpm --filter @clinicos/database supabase:reset",
+    "db:migrate": "pnpm --filter @clinicos/database supabase:migrate",
+    "db:generate": "pnpm --filter @clinicos/database supabase:generate"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
